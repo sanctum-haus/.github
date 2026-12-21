@@ -1,6 +1,6 @@
 # Security Policy
 
-Every repository in `sanctum-haus` treats both software vulnerabilities and accidental leaks of private network or personal data as security incidents.
+Every repository in Le Sanctum (`sanctum-haus`) treats both software vulnerabilities and accidental leaks of private network or personal data as security incidents.
 
 ## Reporting a vulnerability
 

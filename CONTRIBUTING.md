@@ -1,4 +1,4 @@
-# Contributing to Sanctum Haus
+# Contributing to Le Sanctum
 
 Contributions are welcome across code, documentation, tests, and bug reports.
 

@@ -1,0 +1,38 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="46%" r="68%">
+      <stop offset="0%" stop-color="#222226"/>
+      <stop offset="65%" stop-color="#17171a"/>
+      <stop offset="100%" stop-color="#0f0f12"/>
+    </radialGradient>
+    <radialGradient id="amberHalo" cx="50%" cy="50%" r="42%">
+      <stop offset="0%" stop-color="#d4952e" stop-opacity="0.24"/>
+      <stop offset="55%" stop-color="#d4952e" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#d4952e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldFill" x1="340" y1="300" x2="684" y2="724" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ebb44c"/>
+      <stop offset="52%" stop-color="#d4952e"/>
+      <stop offset="100%" stop-color="#b8781b"/>
+    </linearGradient>
+    <linearGradient id="frameStroke" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e5ab42" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#d4952e" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#e5ab42" stop-opacity="0.28"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed obsidian studio surface (clean inside GitHub rounded-square crop) -->
+  <rect width="1024" height="1024" fill="url(#bgGrad)"/>
+
+  <!-- Soft warm amber ambient glow -->
+  <circle cx="512" cy="512" r="420" fill="url(#amberHalo)"/>
+
+  <!-- Subtle architectural inner frame -->
+  <rect x="44" y="44" width="936" height="936" rx="140" stroke="url(#frameStroke)" stroke-width="5" fill="none"/>
+
+  <!-- Official Le Sanctum amber diamond mark (matches favicon.svg & og-image.png proportions) -->
+  <rect x="342" y="342" width="340" height="340" rx="52" transform="rotate(45 512 512)" fill="url(#goldFill)"/>
+  <!-- Subtle specular inner bevel -->
+  <rect x="352" y="352" width="320" height="320" rx="46" transform="rotate(45 512 512)" stroke="#fff4d6" stroke-opacity="0.22" stroke-width="3" fill="none"/>
+</svg>

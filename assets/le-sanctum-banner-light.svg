@@ -1,0 +1,47 @@
+<svg width="1600" height="520" viewBox="0 0 1600 520" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="lightCanvas" cx="50%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#fdfbf7"/>
+      <stop offset="65%" stop-color="#f7f4ee"/>
+      <stop offset="100%" stop-color="#f1ede4"/>
+    </radialGradient>
+    <radialGradient id="lightGlow" cx="50%" cy="22%" r="34%">
+      <stop offset="0%" stop-color="#d4952e" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#d4952e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldDiamondL" x1="760" y1="68" x2="840" y2="148" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#e8aa3b"/>
+      <stop offset="55%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <linearGradient id="ruleGradL" x1="280" y1="0" x2="1320" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b45309" stop-opacity="0"/>
+      <stop offset="20%" stop-color="#b45309" stop-opacity="0.28"/>
+      <stop offset="80%" stop-color="#b45309" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer card -->
+  <rect x="2" y="2" width="1596" height="516" rx="26" fill="url(#lightCanvas)" stroke="#b45309" stroke-opacity="0.20" stroke-width="2"/>
+  <rect x="2" y="2" width="1596" height="516" rx="26" fill="url(#lightGlow)"/>
+
+  <!-- Official Le Sanctum Squircle Emblem -->
+  <rect x="748" y="54" width="104" height="104" rx="22" fill="#1d1d21" stroke="#b45309" stroke-opacity="0.30" stroke-width="2"/>
+  <rect x="780" y="86" width="40" height="40" rx="7" transform="rotate(45 800 106)" fill="url(#goldDiamondL)"/>
+
+  <!-- Wordmark -->
+  <text x="800" y="242" text-anchor="middle" fill="#18181b" font-family="Georgia, Baskerville, serif" font-size="82" font-weight="700" letter-spacing="-1.5">Le Sanctum</text>
+
+  <!-- Subtitle -->
+  <text x="800" y="294" text-anchor="middle" fill="#3f3f46" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="25" font-weight="400" letter-spacing="0.2">Private Apple Silicon AI OS. Proved in Lean 4. Post-Quantum Across the Board.</text>
+
+  <!-- Divider hairline -->
+  <line x1="280" y1="336" x2="1320" y2="336" stroke="url(#ruleGradL)" stroke-width="1.5"/>
+
+  <!-- Proof line -->
+  <text x="800" y="388" text-anchor="middle" fill="#9a5508" font-family="IBM Plex Mono, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="2.4">66 LEAN 4 THEOREMS   ·   31 NOTARIZED RUST DAEMONS   ·   2 SIGNED TCC DOORS</text>
+
+  <!-- Quebec signature -->
+  <text x="800" y="444" text-anchor="middle" fill="#63636e" font-family="IBM Plex Mono, Menlo, monospace" font-size="15.5" font-weight="500" letter-spacing="3.0">CONÇU AU QUÉBEC   ·   MONTRÉAL   ·   SANCTUM.HAUS   ·   SANCTUM.RUN</text>
+</svg>
