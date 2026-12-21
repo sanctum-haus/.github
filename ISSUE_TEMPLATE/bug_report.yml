@@ -1,0 +1,25 @@
+name: Bug Report
+description: Report a bug or regression in a Sanctum Haus repository
+labels: ["bug"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What broke
+      description: Clear, concise description of the bug and expected behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Exact commands or steps. Redact any real IPs, MACs, tokens, or personal names.
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      description: macOS version, chip (M1/M2/M3/M4), and tool version (`sanctum --version`).
+    validations:
+      required: true
