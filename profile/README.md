@@ -40,10 +40,10 @@ brew install sanctum-haus/sanctum/sanctum-cli
 | # | Repository | Purpose | License |
 |---:|---|---|---|
 | 1 | [sanctum-cli](https://github.com/sanctum-haus/sanctum-cli) | Unified CLI (`sanctum`) for local MLX and subscription routing, honest health checks, encrypted backups, and screen-time control. | FSL-1.1-ALv2 |
-| 2 | [sanctum-docs](https://github.com/sanctum-haus/sanctum-docs) | Architecture, runbooks, parents guide, and operations field notes published at [https://sanctum.run](https://sanctum.run). | Dual (CC-BY-4.0 / Apache-2.0) |
-| 3 | [sanctum-haus](https://github.com/sanctum-haus/sanctum-haus) | Product site published at [https://sanctum.haus](https://sanctum.haus). | FSL-1.1-ALv2 |
-| 4 | [homebrew-sanctum](https://github.com/sanctum-haus/homebrew-sanctum) | Official Homebrew tap and Apple Silicon bottles (`brew tap sanctum-haus/sanctum`). | Apache-2.0 |
-| 5 | `sanctum-screen-time` | Local-first family screen-time enforcement across network bridges, Apple Screen Time, PlayStation, Nintendo, and Xbox (public clean-room launch pending final review). | FSL-1.1-ALv2 |
+| 2 | [sanctum-screen-time](https://github.com/sanctum-haus/sanctum-screen-time) | Local-first family screen-time enforcement across network bridges, Apple Screen Time, PlayStation, Nintendo, and Xbox. | FSL-1.1-ALv2 |
+| 3 | [sanctum-docs](https://github.com/sanctum-haus/sanctum-docs) | Architecture, runbooks, parents guide, and operations field notes published at [https://sanctum.run](https://sanctum.run). | Dual (CC-BY-4.0 / Apache-2.0) |
+| 4 | [sanctum-haus](https://github.com/sanctum-haus/sanctum-haus) | Product site published at [https://sanctum.haus](https://sanctum.haus). | FSL-1.1-ALv2 |
+| 5 | [homebrew-sanctum](https://github.com/sanctum-haus/homebrew-sanctum) | Official Homebrew tap and Apple Silicon bottles (`brew tap sanctum-haus/sanctum`). | Apache-2.0 |
 
 ## Security and licensing
 
