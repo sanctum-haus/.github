@@ -34,7 +34,7 @@ You need a Mac with Apple Silicon, macOS 15 or newer, and 16 GB of memory. [Read
 | Repository | What it is | License |
 |---|---|---|
 | [sanctum-cli](https://github.com/sanctum-haus/sanctum-cli) | The command line: the council, health checks, and encrypted backups | FSL-1.1-ALv2 |
-| [homebrew-sanctum](https://github.com/sanctum-haus/homebrew-sanctum) | The Homebrew tap, with signed bottles for Apple Silicon | Apache-2.0 |
+| [homebrew-sanctum](https://github.com/sanctum-haus/homebrew-sanctum) | The Homebrew tap: the recipe, and ready-made files for Apple Silicon | Apache-2.0 |
 | [sanctum-screen-time](https://github.com/sanctum-haus/sanctum-screen-time) | Screen-time rules for a family, on your own network | FSL-1.1-ALv2 |
 | [sanctum-docs](https://github.com/sanctum-haus/sanctum-docs) | The documentation at [sanctum.run](https://sanctum.run) | CC-BY-4.0, MIT |
 | [sanctum-haus](https://github.com/sanctum-haus/sanctum-haus) | The website at [sanctum.haus](https://sanctum.haus) | FSL-1.1-ALv2 |
