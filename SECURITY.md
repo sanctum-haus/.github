@@ -13,11 +13,15 @@ Tell us the repository, the version (`sanctum --version`) or the commit, your ma
 
 ## What happens then
 
-| When | What we do |
+We are a small team. These are our goals, not a contract:
+
+| Goal | What we do |
 |---|---|
-| Within 3 working days | A person answers you |
-| Within 7 working days | We tell you if we can repeat it, and how bad it is |
-| Within 90 days | We publish a repair and an advisory. Faster when somebody uses the weakness already |
+| 3 working days | A person answers you |
+| 7 working days | We tell you if we can repeat it, and how bad it is |
+| 90 days | We publish a repair and an advisory. Faster when somebody uses the weakness already |
+
+If we miss one, write again. You are not a bother.
 
 We name you in the advisory, if you want that. We have no money for rewards yet.
 

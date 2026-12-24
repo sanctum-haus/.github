@@ -16,7 +16,7 @@ Thank you for your time. Code, documentation, tests, and good bug reports all he
 4. Run the checks of the repository. Its README names the command.
 5. Open the pull request, and say how we can check it.
 
-GitHub runs the same checks again. A maintainer answers within 1 week. If nobody does, write a comment: we forgot you, and we are sorry.
+GitHub runs the same checks again, and a maintainer reads your change. We are a small team. If you hear nothing for a week, write a comment: we forgot you, and we are sorry.
 
 | Repository | Set it up | Check it |
 |---|---|---|
