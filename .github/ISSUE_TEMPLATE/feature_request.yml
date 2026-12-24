@@ -1,0 +1,33 @@
+name: An idea
+description: Something that Sanctum should do, or do better
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Which problem do you want to solve?
+      description: Tell us the real situation. The best solution may be a different one.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How should it work?
+      description: Commands, screens, or an example. A rough idea is enough.
+    validations:
+      required: true
+  - type: textarea
+    id: other
+    attributes:
+      label: What do you do today?
+      description: Another tool, a script, or nothing.
+  - type: dropdown
+    id: help
+    attributes:
+      label: Do you want to build it?
+      options:
+        - No, this is only an idea
+        - Yes, with some help
+        - Yes, I can send a pull request
+    validations:
+      required: true

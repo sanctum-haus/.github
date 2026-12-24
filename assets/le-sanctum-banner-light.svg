@@ -34,13 +34,13 @@
   <text x="800" y="242" text-anchor="middle" fill="#18181b" font-family="Georgia, Baskerville, serif" font-size="82" font-weight="700" letter-spacing="-1.5">Le Sanctum</text>
 
   <!-- Subtitle -->
-  <text x="800" y="294" text-anchor="middle" fill="#3f3f46" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="25" font-weight="400" letter-spacing="0.2">Private Apple Silicon AI OS. Proved in Lean 4. Post-Quantum Across the Board.</text>
+  <text x="800" y="294" text-anchor="middle" fill="#3f3f46" font-family="Avenir Next, Helvetica Neue, sans-serif" font-size="25" font-weight="400" letter-spacing="0.2">A private AI council on a Mac that you own.</text>
 
   <!-- Divider hairline -->
   <line x1="280" y1="336" x2="1320" y2="336" stroke="url(#ruleGradL)" stroke-width="1.5"/>
 
   <!-- Proof line -->
-  <text x="800" y="388" text-anchor="middle" fill="#9a5508" font-family="IBM Plex Mono, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="2.4">66 LEAN 4 THEOREMS   ·   31 NOTARIZED RUST DAEMONS   ·   2 SIGNED TCC DOORS</text>
+  <text x="800" y="388" text-anchor="middle" fill="#9a5508" font-family="IBM Plex Mono, Menlo, monospace" font-size="18" font-weight="600" letter-spacing="2.4">7 ADVISORS   ·   1 MAC   ·   $0 A QUESTION</text>
 
   <!-- Quebec signature -->
   <text x="800" y="444" text-anchor="middle" fill="#63636e" font-family="IBM Plex Mono, Menlo, monospace" font-size="15.5" font-weight="500" letter-spacing="3.0">CONÇU AU QUÉBEC   ·   MONTRÉAL   ·   SANCTUM.HAUS   ·   SANCTUM.RUN</text>

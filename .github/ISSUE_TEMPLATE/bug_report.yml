@@ -1,0 +1,58 @@
+name: Something does not work
+description: A command fails, an answer is wrong, or the documentation is wrong
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. A report that we can repeat gets repaired first.
+        **Security problem?** Do not write it here. Use the private form: **Security**, then **Report a vulnerability**.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did you see? Copy the message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we repeat it?
+      description: The exact commands, one per line. Remove names, addresses, and tokens first.
+      placeholder: |
+        1. sanctum haus install
+        2. sanctum council "hello"
+      render: shell
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The answer of `sanctum --version`, or the commit
+      placeholder: sanctum 1.0.24
+    validations:
+      required: true
+  - type: input
+    id: mac
+    attributes:
+      label: Your Mac
+      description: Chip, memory, and macOS version
+      placeholder: M4, 32 GB, macOS 26.2
+    validations:
+      required: true
+  - type: textarea
+    id: report
+    attributes:
+      label: Report
+      description: Optional. `sanctum bug-report` makes one and removes secrets. Read it before you paste it.
+      render: text
+  - type: checkboxes
+    id: clean
+    attributes:
+      label: Before you send it
+      options:
+        - label: I searched the open issues, and this is not there yet.
+          required: true
+        - label: My text holds no password, no token, no address of my network, and no name of my family.
+          required: true
