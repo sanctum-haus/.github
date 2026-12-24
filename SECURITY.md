@@ -1,24 +1,36 @@
-# Security Policy
+# Security
 
-Every repository in Le Sanctum (`sanctum-haus`) treats both software vulnerabilities and accidental leaks of private network or personal data as security incidents.
+We want to hear about a weakness before somebody uses it. That includes private data that we published by accident.
 
-## Reporting a vulnerability
+## Report it in private
 
-Do not open a public GitHub issue for security reports.
+1. **On GitHub (best):** open the repository, then **Security**, then **Report a vulnerability**. Only the maintainers see it.
+2. **By email:** security@sanctum.run
 
-1. **GitHub Security Advisories (preferred):** Open a private advisory under the affected repository's **Security > Advisories** tab.
-2. **Email:** Send details to `security@sanctum.run`.
+Please do not open a public issue.
 
-Include the repository name, version or commit SHA, macOS version (if applicable), reproduction steps, and security impact.
+Tell us the repository, the version (`sanctum --version`) or the commit, your macOS version, the steps, and what an attacker gets. A rough report today is better than a perfect one next month.
 
-## Response timeline
+## What happens then
 
-- **Acknowledgement:** Within 3 business days.
-- **Triage and assessment:** Within 7 business days.
-- **Fix and disclosure:** Coordinated fix and advisory within 90 days, faster for actively exploited issues or live data exposures.
+| When | What we do |
+|---|---|
+| Within 3 working days | A person answers you |
+| Within 7 working days | We tell you if we can repeat it, and how bad it is |
+| Within 90 days | We publish a repair and an advisory. Faster when somebody uses the weakness already |
 
-## Supply-chain posture
+We name you in the advisory, if you want that. We have no money for rewards yet.
 
-- Official `sanctum-cli` releases include GitHub artifact attestations (`gh attestation verify`).
-- Official Homebrew formulas verify pinned SHA-256 digests and Apple Silicon bottles.
-- Every public repository runs automated secret and structural PII checks in CI.
+## Which versions get repairs
+
+The newest release of each program. The beta moves fast, and we do not repair older versions.
+
+## You act in good faith, and so do we
+
+We take no legal steps against you when you test on your own devices and accounts, do not touch the data of other people, and give us time to repair before you publish.
+
+## Check what you install
+
+- **The command line:** `gh attestation verify FILE --repo sanctum-haus/sanctum-cli` proves that GitHub Actions built the file from this source. Each release also has a [Sigstore](https://www.sigstore.dev) signature.
+- **The engine:** we sign each program with our Apple Developer ID, and Apple's notary service accepted them. `sanctum` checks the signature and the checksum before it installs.
+- **Homebrew:** the formula names the SHA-256 of each file.

@@ -107,7 +107,7 @@ def scan_directory(root: Path, *, allow_self_test_marker: bool = False) -> list[
 
     for dirpath, dirnames, filenames in os.walk(root):
         dirnames[:] = sorted(d for d in dirnames if d not in SKIP_DIRS)
-        for fname in sorted(filenames):
+        for fname in sorted(f for f in filenames if f != ".git"):  # in a git worktree .git is a file
             fpath = Path(dirpath) / fname
             rel = fpath.relative_to(root).as_posix()
             lower_name = fname.lower()

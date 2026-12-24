@@ -3,51 +3,47 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sanctum-haus/.github/main/assets/le-sanctum-banner-dark.png">
       <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/sanctum-haus/.github/main/assets/le-sanctum-banner-light.png">
-      <img alt="Le Sanctum: Private Apple Silicon AI OS. Proved in Lean 4. Post-Quantum Across the Board. Conçu au Québec." src="https://raw.githubusercontent.com/sanctum-haus/.github/main/assets/le-sanctum-banner-dark.png" width="100%">
+      <img alt="Le Sanctum. A private AI council on a Mac that you own." src="https://raw.githubusercontent.com/sanctum-haus/.github/main/assets/le-sanctum-banner-dark.png" width="100%">
     </picture>
   </a>
 </p>
 
 <p align="center">
-  <strong>Your haus. Your data. Your rules.</strong><br>
-  Built in Québec · Runs in your haus · <a href="https://sanctum.haus">sanctum.haus</a> · <a href="https://sanctum.run">sanctum.run</a>
+  <a href="https://sanctum.haus">Website</a> ·
+  <a href="https://sanctum.run">Documentation</a> ·
+  <a href="https://github.com/sanctum-haus/sanctum-cli/releases/latest">Latest release</a> ·
+  <a href="https://github.com/sanctum-haus/.github/blob/main/CONTRIBUTING.md">Contribute</a>
 </p>
 
----
+Sanctum is an AI council that runs on a Mac that you own. You ask a question. 7 advisors answer, and 1 of them sums up. The model runs on your Mac: your questions stay there, and a question costs $0.
 
-**Le Sanctum** is a local-first Apple Silicon AI operating system, home-governance suite, and family screen-time platform built in Montréal, Québec. Every safety boundary runs on hardware you own with zero cloud dependency.
+Sanctum is in public beta, and it is free.
 
-## Install
+## Start
 
 ```bash
 curl -fsSL https://sanctum.run/install.sh | bash
+sanctum haus install
+sanctum council "What should I back up first?"
 ```
 
-Or install the signed CLI directly via Homebrew:
-
-```bash
-brew install sanctum-haus/sanctum/sanctum-cli
-```
-
-## Architecture at a glance
-
-- **Math as law:** 66 Lean 4 constitutional theorems verify safety invariants before runtime execution.
-- **Notarized Apple Silicon core:** 31 signed Rust daemons operate behind Two-Door macOS TCC isolation with zero raw UI scripting.
-- **Post-quantum transport:** Every internal link uses ML-KEM-768 hybrid TLS 1.3 and post-quantum WireGuard with classical fallback disabled.
+You need a Mac with Apple Silicon, macOS 15 or newer, and 16 GB of memory. [Read the script first](https://sanctum.run/install.sh), or [install it step by step](https://sanctum.run/getting-started/installation/).
 
 ## Repositories
 
-| # | Repository | Purpose | License |
-|---:|---|---|---|
-| 1 | [sanctum-cli](https://github.com/sanctum-haus/sanctum-cli) | Unified CLI (`sanctum`) for local MLX and subscription routing, honest health checks, encrypted backups, and screen-time control. | FSL-1.1-ALv2 |
-| 2 | [sanctum-screen-time](https://github.com/sanctum-haus/sanctum-screen-time) | Local-first family screen-time enforcement across network bridges, Apple Screen Time, PlayStation, Nintendo, and Xbox. | FSL-1.1-ALv2 |
-| 3 | [sanctum-docs](https://github.com/sanctum-haus/sanctum-docs) | Architecture, runbooks, parents guide, and operations field notes published at [https://sanctum.run](https://sanctum.run). | Dual (CC-BY-4.0 / Apache-2.0) |
-| 4 | [sanctum-haus](https://github.com/sanctum-haus/sanctum-haus) | Product site published at [https://sanctum.haus](https://sanctum.haus). | FSL-1.1-ALv2 |
-| 5 | [homebrew-sanctum](https://github.com/sanctum-haus/homebrew-sanctum) | Official Homebrew tap and Apple Silicon bottles (`brew tap sanctum-haus/sanctum`). | Apache-2.0 |
+| Repository | What it is | License |
+|---|---|---|
+| [sanctum-cli](https://github.com/sanctum-haus/sanctum-cli) | The command line: the council, health checks, and encrypted backups | FSL-1.1-ALv2 |
+| [homebrew-sanctum](https://github.com/sanctum-haus/homebrew-sanctum) | The Homebrew tap, with signed bottles for Apple Silicon | Apache-2.0 |
+| [sanctum-screen-time](https://github.com/sanctum-haus/sanctum-screen-time) | Screen-time rules for a family, on your own network | FSL-1.1-ALv2 |
+| [sanctum-docs](https://github.com/sanctum-haus/sanctum-docs) | The documentation at [sanctum.run](https://sanctum.run) | CC-BY-4.0, MIT |
+| [sanctum-haus](https://github.com/sanctum-haus/sanctum-haus) | The website at [sanctum.haus](https://sanctum.haus) | FSL-1.1-ALv2 |
 
-## Security and licensing
+## Do not trust us. Check.
 
-- **Source-available with open future:** Core Le Sanctum software ships under the Functional Source License 1.1 with Apache 2.0 Future Grant (`FSL-1.1-ALv2`), converting each release to Apache 2.0 after two years.
-- **Verified provenance:** Official `sanctum-cli` releases ship with keyless Sigstore OIDC and SLSA v1 GitHub artifact attestations (`gh attestation verify`).
-- **No-Leak discipline:** Every public repository enforces secret scanning, push protection, and automated structural PII checks in CI.
-- **Report a vulnerability:** Open a private GitHub Security Advisory on the affected repository or email `security@sanctum.run`.
+- **Built in public.** GitHub Actions builds each release of the command line and signs it. `gh attestation verify FILE --repo sanctum-haus/sanctum-cli` tells you if your copy is the real one.
+- **Accepted by Apple.** We sign each program of the engine, and Apple's notary service accepted them. `sanctum` checks our signature before it installs. The source of the engine is not public yet.
+- **Fair Source.** You can read, run, and change the code in these repositories. You may not sell it as a competing product. Each version becomes Apache 2.0 after 2 years. Read more at [fsl.software](https://fsl.software).
+- **A private door for security reports.** Our [security policy](https://github.com/sanctum-haus/.github/blob/main/SECURITY.md) names it, and our answer times.
+
+<p align="center">Built in Québec. Runs in your haus.</p>

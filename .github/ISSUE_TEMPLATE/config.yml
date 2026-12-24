@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Read the documentation
+    url: https://sanctum.run
+    about: Installation, first steps, and answers to common questions
+  - name: Ask a question by email
+    url: https://github.com/sanctum-haus/.github/blob/main/SUPPORT.md
+    about: Where to get help, and what to send
+  - name: Report a security problem in private
+    url: https://github.com/sanctum-haus/.github/blob/main/SECURITY.md
+    about: Never in a public issue. This page shows the private way.
