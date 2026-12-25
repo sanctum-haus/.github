@@ -22,7 +22,7 @@ GitHub runs the same checks again, and a maintainer reads your change. We are a 
 |---|---|---|
 | `sanctum-cli` | `make venv && make install` | `make check` |
 | `sanctum-screen-time` | `pip install -e . -r requirements-dev.txt` | `make test` |
-| `sanctum-docs`, `sanctum-haus` | `pnpm install` | `pnpm build` |
+| `docs`, `sanctum-haus` | `pnpm install` | `pnpm build` |
 | `homebrew-sanctum` | `brew tap sanctum-haus/sanctum` | `brew audit --strict sanctum-haus/sanctum/sanctum-cli` |
 
 ## Write it so that everybody understands it
